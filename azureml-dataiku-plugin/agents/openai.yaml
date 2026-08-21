@@ -1,0 +1,4 @@
+interface:
+  display_name: "AzureML Dataiku Plugin"
+  short_description: "Build AzureML integrations for Dataiku"
+  default_prompt: "Use $azureml-dataiku-plugin to build or update a Dataiku plugin or Python script that authenticates with AzureML, lists endpoints, or invokes AzureML inference endpoints safely."
